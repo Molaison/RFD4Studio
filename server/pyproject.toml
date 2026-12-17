@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rfd4-studio"
+version = "0.3.0"
+description = "RFD4 Studio web gateway and PyMOL API"
+requires-python = ">=3.12,<3.13"
+license-files = ["LICENSE.atomworks-studio.md"]
+dependencies = [
+    "atomworks[ml]==3.0.4",
+    "biotite>=1.6,<2",
+    "fastapi==0.162.5",
+    "gradio==6.31.0",
+    "httpx>=0.28,<1",
+    "itsdangerous>=2.2,<3",
+    "jaxtyping",
+    "numpy>=1.26,<3",
+    "pydantic>=2.10,<3",
+    "python-multipart>=0.0.20,<1",
+    "rdkit",
+    "uvicorn>=0.34,<1",
+]
+
+[project.scripts]
+rfd4-studio = "rfd4_gateway.cli:main"
+
+[project.entry-points."atomworks_studio.annotations"]
+rfd4 = "atomworks_studio_rfd4"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+annotation_studio = ["web/**/*", "guide/**/*", "examples/*"]
+atomworks_studio_rfd4 = ["_upstream/**/*"]
+atomworks_studio_editing = ["annotation_palette.json"]
+atomworks_studio_pymol = ["*.yaml"]

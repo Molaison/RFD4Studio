@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.env
+.rfd4/
+backends.json
+access-token
+session-secret
+worker-token

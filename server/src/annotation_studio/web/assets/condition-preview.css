@@ -1,0 +1,34 @@
+.condition-target-preview {
+  margin: 8px 0; padding: 10px;
+  border: 1px solid #d645ac; border-radius: 4px;
+  background: var(--surface-recessed, #f3f6fa); color: inherit;
+}
+.condition-target-preview[hidden] { display: none; }
+.condition-target-preview p { margin: 5px 0; line-height: 1.4; }
+.condition-target-preview > div > strong { display: block; font-size: 14px; line-height: 1.4; }
+.condition-target-preview .target-instruction { color: var(--warning); }
+.condition-target-preview fieldset { margin: 8px 0; padding: 8px; border: 1px solid var(--border-strong); }
+.condition-target-preview legend { color: var(--text-secondary); font-size: 12px; }
+.condition-target-preview details { margin: 6px 0; }
+.condition-target-preview details > summary { margin-bottom: 0; padding: 6px 0; }
+.condition-target-preview details[open] > summary { color: var(--text); }
+.condition-target-preview ol, .condition-target-preview ul {
+  max-height: 150px; overflow: auto; padding-left: 24px; margin: 5px 0;
+}
+.condition-target-preview .target-legend { color: var(--text-muted); font-size: 12px; }
+.condition-target-preview .button-row { margin: 10px 0; }
+.condition-target-preview .button-row button { flex: 1 1 auto; min-height: 36px; }
+.condition-target-preview p { overflow-wrap: anywhere; }
+.condition-target-choice {
+  display: flex; align-items: flex-start; gap: 6px; margin: 4px 0;
+  min-height: 32px; padding: 5px 0; line-height: 1.4;
+}
+.condition-target-choice input { width: auto; margin-top: 2px; flex: none; }
+#confirm-condition-targets:not(:disabled) { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+#condition-guidance p { margin: 3px 0; line-height: 1.45; }
+#condition-guidance { color: var(--text-secondary); font-size: 12px; }
+#condition-guidance > p { margin: 0 0 8px; }
+#condition-guidance details { font-size: 12px; color: var(--text-muted); }
+#condition-guidance details[open] { padding: 8px; background: var(--surface-recessed); }
+#condition-guidance details[open] summary { color: var(--text); margin-bottom: 8px; }
+#sequence-probability-conditions > p { font-size: 12px; line-height: 1.45; }
